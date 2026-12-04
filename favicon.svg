@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="15" fill="#192119"/>
-  <g fill="#ff8359">
-    <ellipse cx="32" cy="21" rx="6" ry="12"/>
-    <ellipse cx="32" cy="21" rx="6" ry="12" transform="rotate(60 32 32)"/>
-    <ellipse cx="32" cy="21" rx="6" ry="12" transform="rotate(120 32 32)"/>
-    <ellipse cx="32" cy="21" rx="6" ry="12" transform="rotate(180 32 32)"/>
-    <ellipse cx="32" cy="21" rx="6" ry="12" transform="rotate(240 32 32)"/>
-    <ellipse cx="32" cy="21" rx="6" ry="12" transform="rotate(300 32 32)"/>
-  </g>
-  <circle cx="32" cy="32" r="6" fill="#192119"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#C4F041"/><circle cx="32" cy="32" r="15" fill="#FA8E66"/><path d="M24 34 c2 -8 10 -10 13 -6 c3 5 -3 10 -7 7 c-4 -3 1 -10 8 -8" fill="none" stroke="#111" stroke-width="3.4" stroke-linecap="round"/></svg>
