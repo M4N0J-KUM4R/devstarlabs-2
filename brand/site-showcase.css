@@ -1,0 +1,78 @@
+/* Styles are scoped to the requested brand slots and Command Center preview. */
+.dsl-nav-mark{display:block;position:relative;width:100%;aspect-ratio:113/27}
+.dsl-nav-mark img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;object-position:left}
+.dsl-nav-mark .dsl-logo-light{opacity:calc(1 - var(--nav-inverse,0))}
+.dsl-nav-mark .dsl-logo-dark{opacity:var(--nav-inverse,0)}
+.dsl-brand-image{display:block;width:100%;height:100%;object-fit:contain}
+.dsl-loader-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+[data-loader] .dsl-loader-counter{visibility:hidden!important}
+.dsl-showcase{--dsl-ink:#162131;--dsl-copy:#4d5b6d;--dsl-line:#dae0e6;--dsl-panel:#fff;--dsl-orange:#b84708;--dsl-bright:#fe7c1e;max-width:1050px;margin:0 auto;color:var(--dsl-ink);font:clamp(14px,1.3vw,17px)/1.42 system-ui,sans-serif;text-align:left;letter-spacing:normal}
+.dsl-showcase *{box-sizing:border-box}
+.dsl-showcase [hidden]{display:none!important}
+.dsl-showcase :focus-visible{outline:3px solid #027acf;outline-offset:3px}
+.dsl-stage.dashboard_stage{aspect-ratio:auto}
+.dsl-mobile-showcase .dashboard_wrapper{margin:clamp(26px,6vw,54px) 0 0;padding:0}
+.dsl-mobile-showcase .dashboard_scene{perspective:none}
+.dsl-mobile-showcase .dashboard_title{margin-bottom:0}
+.dsl-showcase .dsl-board{border:1px solid #c9d0d7;border-radius:clamp(16px,2vw,26px);box-shadow:0 18px 45px #131b3020;overflow:hidden;background:#f2f4f7;display:grid;grid-template-columns:minmax(165px,22%) minmax(0,1fr)}
+.dsl-showcase .dsl-board-nav{background:#121a29;color:#fff;padding:22px 13px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.dsl-showcase .dsl-board-brand{display:flex;align-items:center;gap:8px;padding:0 6px;font-weight:750;font-size:13px}
+.dsl-showcase .dsl-board-brand img{width:27px;height:27px;object-fit:contain;flex:none}
+.dsl-showcase .dsl-tabs{display:flex;flex-direction:column;gap:4px}
+.dsl-showcase .dsl-tabs button{color:#cbd5df;text-align:left;min-height:42px;border-radius:8px;padding:8px 9px;font:inherit;font-size:13px;cursor:pointer}
+.dsl-showcase .dsl-tabs button[aria-selected="true"]{background:#253146;color:#fff;box-shadow:inset 3px 0 var(--dsl-bright)}
+.dsl-showcase .dsl-tabs button:disabled{cursor:default}
+.dsl-showcase .dsl-board-workspace{background:#f2f4f7;min-width:0}
+.dsl-showcase .dsl-board-header{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border-bottom:1px solid var(--dsl-line);padding:16px clamp(12px,2.4vw,26px)}
+.dsl-showcase .dsl-board-title{font-size:clamp(20px,2.45vw,33px);font-weight:760;letter-spacing:-.04em;line-height:1.06}
+.dsl-showcase .dsl-kicker{font-size:11px;color:var(--dsl-orange);font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+.dsl-showcase .dsl-demo-flag{display:inline-flex;min-width:max-content;border:1px solid var(--dsl-line);border-radius:99px;background:#fff;padding:5px 9px;font-size:11px;font-weight:700;color:var(--dsl-copy)}
+.dsl-showcase .dsl-panel{min-height:340px;padding:clamp(12px,2.4vw,26px)}
+.dsl-showcase .dsl-panel[tabindex]{outline-offset:-3px}
+.dsl-showcase .dsl-heading{font-size:22px;letter-spacing:-.025em;font-weight:750;color:var(--dsl-ink)}
+.dsl-showcase .dsl-caption{color:var(--dsl-copy);font-size:13px;margin-top:3px}
+.dsl-showcase .dsl-metrics,.dsl-graphs,.dsl-service-grid{display:grid;gap:10px;margin-top:13px}
+.dsl-showcase .dsl-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+.dsl-showcase .dsl-tile,.dsl-chart,.dsl-detail,.dsl-service{background:#fff;border:1px solid var(--dsl-line);border-radius:12px;padding:12px;min-width:0}
+.dsl-showcase dt{font-size:12px;color:var(--dsl-copy);font-weight:650}
+.dsl-showcase dd{margin-top:4px;font-size:clamp(14px,2.1vw,23px);font-weight:750;line-height:1.2}
+.dsl-showcase .dsl-graphs{grid-template-columns:1.5fr 1fr}
+.dsl-showcase .dsl-chart h4,.dsl-detail h4{font-size:14px;font-weight:750}
+.dsl-showcase .dsl-bars{display:flex;gap:6px;margin-top:10px;text-align:center}
+.dsl-showcase .dsl-bar{flex:1;min-width:0;font-size:10px;color:var(--dsl-copy)}
+.dsl-showcase .dsl-bar i{height:var(--bar);margin-top:calc(68px - var(--bar));display:grid;place-items:center;border-radius:6px 6px 2px 2px;background:var(--color);color:#fff;font-size:12px;font-style:normal;font-weight:750;margin-bottom:4px}
+.dsl-showcase .dsl-list,.dsl-rows{list-style:none;margin:8px 0 0;padding:0}
+.dsl-showcase .dsl-list li,.dsl-rows li{padding:8px 0;border-top:1px solid var(--dsl-line);font-size:13px}
+.dsl-showcase .dsl-rows li{display:flex;justify-content:space-between;gap:9px;align-items:center}
+.dsl-showcase .dsl-rows small{color:var(--dsl-copy);text-align:right}
+.dsl-showcase .dsl-detail{margin-top:12px}
+.dsl-showcase .dsl-service-grid{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:15px}
+.dsl-showcase .dsl-service{display:block;text-decoration:none;transition:background .2s ease,border-color .2s ease}
+.dsl-showcase .dsl-service:hover,.dsl-showcase .dsl-service:focus-visible{background:#fff8f2;border-color:var(--dsl-bright)}
+.dsl-showcase .dsl-service b{font-size:14px;display:block}
+.dsl-showcase .dsl-service p{font-size:12px;color:var(--dsl-copy);margin-top:5px;overflow-wrap:anywhere}
+@media(max-width:760px){
+ .dsl-showcase .dsl-board{grid-template-columns:1fr}
+ .dsl-showcase .dsl-board-nav{padding:10px 9px;gap:7px}
+ .dsl-showcase .dsl-tabs{flex-direction:row;flex-wrap:wrap;gap:2px}
+ .dsl-showcase .dsl-tabs button{font-size:12px;padding:5px 7px;min-height:34px}
+ .dsl-showcase .dsl-tabs button[aria-selected="true"]{box-shadow:inset 0 -2px var(--dsl-bright)}
+ .dsl-showcase .dsl-panel{min-height:0}
+ .dsl-showcase .dsl-graphs{grid-template-columns:1fr}
+ .dsl-showcase .dsl-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:370px){
+ .dsl-showcase .dsl-tile{padding:8px}
+ .dsl-showcase .dsl-metrics{gap:5px}
+ .dsl-showcase .dsl-board-brand img{width:23px;height:23px}
+ .dsl-showcase .dsl-bar{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){.dsl-showcase .dsl-service{transition:none}}
+.dsl-brand-slot{position:relative}
+.dsl-brand-slot>.dsl-brand-image{position:absolute;inset:0}
+[data-dsl-brand-slot]>svg{visibility:hidden!important}
+.dsl-mobile-showcase .app-demo_cta{margin:22px auto 0}
+/* Keep the CTA's animated frame clear of the service cards. */
+.app-demo_stage:has(.dsl-showcase)+.app-demo_cta{margin:0 auto}
+.dsl-nav-mark img{object-fit:cover;object-position:center}
+.dsl-loader-image{scale:1.7}
